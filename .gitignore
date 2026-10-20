@@ -17,3 +17,10 @@ courseware/technical-anchor-inventory.csv
 # Only the current PPT, LG and LP are published; superseded versions live in
 # courseware/archive/ locally and are never pushed
 /CLAUDE.md
+
+# Facilitator Guide + Assessment Plan embed the answer keys and rubric:
+# trainer-only (Google Drive + TMS), never GitHub
+**/FG_*
+**/FG-*
+**/Assessment_Plan_*
+**/AP-*
